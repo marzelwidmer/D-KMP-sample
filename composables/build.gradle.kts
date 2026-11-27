@@ -12,7 +12,7 @@ dependencies {
 }
 
 kotlin {
-    jvmToolchain(18)
+    jvmToolchain(17)
     androidTarget {
         compilations.all {
             kotlinOptions.freeCompilerArgs += "-opt-in=kotlin.RequiresOptIn"

@@ -14,7 +14,7 @@ dependencies {
 }
 
 kotlin {
-    jvmToolchain(18)
+    jvmToolchain(17)
     androidTarget()
     listOf(
         iosX64(),
